@@ -1,0 +1,32 @@
+{
+	"name": "backend",
+	"version": "1.0.0",
+	"description": "",
+	"main": "server.ts",
+	"type": "commonjs",
+	"scripts": {
+		"start": "ts-node src/server.ts",
+		"dev": "ts-node src/server.ts",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@aws-sdk/client-s3": "^3.917.0",
+		"@aws-sdk/s3-request-presigner": "^3.918.0",
+		"@prisma/client": "^6.18.0",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.3",
+		"express": "^5.1.0",
+		"multer": "^2.0.2",
+		"prisma": "^6.18.0",
+		"ts-node": "^10.9.2"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.0",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.4",
+		"@types/multer": "^2.0.0",
+		"@types/node": "^24.9.1"
+	}
+}
